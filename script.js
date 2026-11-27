@@ -6,7 +6,7 @@ class Animal {
 	}
 	get species()
 	{
-		console.log(this._species);
+		return this._species;
 	}
 	makeSound()
 	{
